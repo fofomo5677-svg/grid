@@ -1,0 +1,158 @@
+@media screen and (max-width:1200px) {
+    .container{
+        grid-template-rows: repeat(6,400px) 150px 300px;
+    } 
+    .part-tow {
+        grid-area:1/1/2/5;
+     }
+     .part-one-dis{
+        grid-area:2/1/3/3;
+     }
+     .part-one-image {
+        grid-area: 2/3/3/5;
+     }
+     .part-three{
+        grid-area: 3/1/4/3;
+
+     }
+     .part-four{
+        grid-area: 4/1/5/3;
+     }
+     .p-f-tow{
+        grid-area:  4/3/5/5;
+     }
+     .part-five{
+        grid-area:5/3/7/5 ;
+     }
+     .part-six{
+        grid-area: 3/3/4/5;
+     }
+     .part-seven{
+        grid-area: 6/1/7/3;
+     }
+     .part-seven img{
+        width: 400px;
+        bottom: -119px;
+        left: -60px;
+     }
+     .part-seven h3{
+      position: relative;
+      top: 70px;
+     }
+     .part-eight{
+        grid-area: 5/1/6/3;
+     }
+     .part-eight-co{
+        top: 90px;
+     }
+     .part-nine{
+        grid-area: 7/1/8/5;
+
+     }
+     .part-nine h3 {
+        width: 100%;
+     }
+     .part-tin{
+        grid-area: 8/1/9/5;
+     }
+}
+@media screen and (max-width: 600px){
+    .container{
+        grid-template-columns:repeat(3,1fr);
+        grid-template-rows:repeat(7,300px)250px 200px 300px 200px 250px ;
+    }
+.part-tow h1{
+    font-size: 30px;
+}
+.part-one-dis{
+    width: 251px;
+    grid-area:2/1/3/4;
+}
+.part-one-image {
+    grid-area: 3/1/4/4;
+}
+.part-one-image img {
+width: 217px;
+        top: 0;
+        left: 50px;
+}
+.part-three{
+    grid-area: 4/1/5/4;
+}
+.part-three h3{
+    width: 250px;
+}
+.part-three img {
+    width: 250px;
+}
+.part-four{
+    grid-area: 6/1/7/4;
+    position: relative;
+}
+.part-four h3 {
+    width: 350px;
+    position: relative;
+    left: -100px; 
+}
+
+.p-f-tow p
+.part-four img {
+    width: 600px;
+    position: relative;
+    left: -460px; 
+}
+.p-f-tow{
+        grid-area:  7/1/8/4;
+}
+.part-five{
+    grid-area:10/1/12/4 ;
+}
+.fi-fi-one{
+width: 250px;
+height: 250px;
+}
+.FI-p-one img{
+    width: 150px;
+}
+.FI-p-one{
+        top: 10px;
+}
+.part-six{
+    grid-area:5/1/6/4 ;
+}
+.part-six img {
+    width: 220px;
+    position: relative;
+    left:60px;
+}
+.part-seven{
+  grid-area:9/1/10/4;
+}
+.part-seven img{
+    width: 250px;
+    position: relative;
+     top: -24px;
+     left: -30px;
+}
+.part-seven h3{
+    position: relative;
+    top: -5px;
+}
+.part-eight{
+    grid-area: 8/1/9/4;
+}
+.part-nine {
+    grid-area: 12/1/13/4;
+}
+.part-tin{
+grid-area: 14/1/15/4;
+flex-direction: column;
+}
+.part-tin h3 {
+    width: 100%;
+    text-align: center;
+}
+}
+   
+    
+

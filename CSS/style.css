@@ -1,0 +1,365 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 13px;
+
+}
+ span{
+    font-family: Montserrat, sans-serif;
+    color: #9fa3a7;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.container {
+    display: grid;
+    grid-template-columns:repeat(4,25%);
+    grid-template-rows:400px 400px 400px 200px ;
+}
+.part-one {
+    padding-top: 50px;
+padding-left: 50px;
+align-items: center;
+display: grid;
+
+}
+.part-one-dis {
+    width: 200px;
+    grid-area: 1/1/2/2;
+}
+.part-one-dis h2{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+.part-one-dis p{
+    color: #9fa3a7;
+}
+.part-one-image{
+    position: relative;
+}
+.part-one-image img{
+    width:250px;
+    grid-area: 1/2/2/3;
+    position: relative;
+    bottom:-13.5%;
+}
+
+/**part-tow**/
+
+.part-tow{
+    grid-area: 1/3/2/5;
+    background-color: #f7f8f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.part-tow h1{
+    font-family: Arvo, sans-serif;
+    width: 400px;
+    font-size: 40px;
+    line-height: 60px;
+    font-weight: 400;
+}
+.part-tow a {
+    color: rgb(26, 197, 197);
+}
+
+/**PART three**/
+.part-three{
+    grid-area: 2/1/3/2;
+    background-color: orangered;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.part-three h3{
+     margin-bottom: 10px;
+    font-family: Arvo, sans-serif;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: bold;   
+}
+.part-three-image img{
+    width: 350px;
+}
+.part-three a{
+    text-decoration: none;
+    color: gold;
+
+}
+/**part four**/
+.part-four {
+    grid-area: 2/2/3/3;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+    position: relative;
+    bottom: -4px;
+}
+.p-f-one h3 {
+    margin-bottom: 10px;
+    font-family: Arvo, sans-serif;
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 400;
+    margin-block:15px ;
+}
+.p-f-one{
+    width: 200px;
+}
+.p-f-one img {
+    width: 400px;
+    position: relative;
+    left: -130%;
+}
+.p-f-tow{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    grid-area: 2/3/3/4;
+}
+.p-f-tow p{
+    font-size: 16px;
+    line-height: 23px;
+    color:gray;
+    padding: 15px;
+}
+.p-f-tow a {
+    color: #27b9c2;
+    text-decoration: none;
+    align-self: flex-start;
+    margin: 15px;
+}
+/**part-five**/
+.part-five{
+    grid-area: 2/4/4/5;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+    text-align: center;
+    background-color: #8f76bc;
+    color: white;
+    overflow: hidden;
+}
+.fi-fi-one{
+    
+   background-color: #8166b0;
+   border-radius: 50%;
+   width: 373px;
+   height: 373px;
+   position: relative;
+}
+.FI-p-one{
+position: absolute;
+left: 16%;
+top: 13%;
+}
+.FI-p-one img{
+    position: relative;
+    width: 250px;
+}
+.fi-p-tow h3{
+    margin-block:15px;
+    font-size: 32px;
+    line-height: 36px;
+    margin-top: 20px;
+    font-family: Arvo, sans-serif;
+
+}
+.fi-p-tow p{
+    width: 290px;
+  line-height: 30px;
+  font-size: 16px;
+  font-weight: 600px;
+}
+.fa-flag {
+    color: gold;
+    padding-block: 3px;
+}
+.part-five button {
+height: 50px;
+width: 140px;
+border-radius: 30px;
+border: none;
+background-color: gold;
+margin-top: 30px;
+}
+.part-five button a{
+    text-decoration: none;
+    color: black;
+ letter-spacing: 2.4px;
+}
+
+/**part six**/
+.part-six{
+    grid-area: 3/1/4/2;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+.part-six h3 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+.part-six img{
+ width: 290px;
+}
+.part-six a {
+    text-decoration: none;
+    padding-block: 10px;
+    color: #27b9c2;
+    letter-spacing: 4px;
+}
+/**part seven**/
+.part-seven{
+    grid-area: 3/2/4/4;
+    background-color: #93b6b7;
+    background-image: url(../images/5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-position: 50% 100%;
+    background-size: 80%;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.part-seven img {
+    width: 650px;
+    position: relative;
+    left:-80px;
+    bottom: -7%;
+}
+.part-seven p{
+    position: absolute;
+    left: 30px;
+    top: 20px;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: #fa684f;
+    font-size: 8px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+}
+.part-seven h3{
+    width: 300px;
+    margin-top: 50px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    color: white;
+}
+
+
+/**part-eight**/
+.part-eight{
+    background-color: #38d5f4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+.part-eight-co  {
+    width: 220px;
+    height: 220px;
+    background-color: #35cfed;
+    border-radius: 50%;
+    text-align: center;
+    position: relative;
+    top: -10px;
+}
+.part-eight-co img{
+    width: 50px;
+ padding-top: 30px;
+}
+.part-eight-co h3 {
+    width: 150px;
+    font-family: Arvo, sans-serif;
+    font-weight: 400;
+    color: white;
+    font-size: 25px;    
+    margin-inline: auto;
+}
+/**part nine**/
+.part-nine{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+}
+.part-nine p{
+    background-color: #7bc424;
+    margin-block: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 7px;
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+}
+.part-nine h3{
+    width: 300px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+}
+/**part-tin**/
+.part-tin{
+    grid-area: 4/3/5/5;
+    background-color: #2c2c2c;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+}
+
+.part-tin img {
+    width: 200px;
+    display: inline-block;
+    position: relative;
+    left: -30px;
+}
+.part-tin h3 {
+    margin-bottom: 10px;
+    font-family: Arvo, sans-serif;
+    font-size: 25px;
+    line-height: 1.2;
+    font-weight: 400;
+    margin-block:15px ;
+    color: white;
+    width: 300px;
+    padding-left: 15px;
+}
